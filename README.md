@@ -19,12 +19,13 @@ Visit [warlui.com](https://warlui.com) for downloads and installation instructio
 
 ## Make It Your Own
 
-- **Four themes** — Clean, Defender, Tusca Steel, and Hibernian Roots.
-- **Eight color palettes** — choose the color scheme that suits your interface.
-- **Customizable HUD** — configure resource bars, target information, and compass options.
-- **Window options** — choose layouts for interface windows such as stats, inventory, and pet controls.
-- **Hotbar customization** — adjust the presentation of your action bars.
-- **WarlUI Options** — configure your interface through the included options application.
+- **Four themes** Clean, Defender, Tusca Steel, and Hibernian Roots.
+- **Eight color palettes** choose the color scheme that suits your interface.
+- **Customizable HUD**  configure resource bars, target information, and compass options.
+- **Window options** choose layouts for interface windows such as stats, inventory, and pet controls.
+- **Hotbar customization** adjust the presentation of your action bars.
+- **HealerHelpers** Custom HealerHelpers you never saw before
+- **WarlUI Options** configure your interface through the included options application.
 
 ## Themes
 
