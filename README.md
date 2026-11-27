@@ -19,7 +19,7 @@ Visit [warlui.com](https://warlui.com) for downloads and installation instructio
 
 ## Make It Your Own
 
-- **Four themes** Clean, Defender, Tusca Steel, and Hibernian Roots.
+- **Five themes** Clean, Defender, Tusca Steel, and Hibernian Roots.
 - **Eight color palettes** choose the color scheme that suits your interface.
 - **Customizable HUD**  configure resource bars, target information, and compass options.
 - **Window options** choose layouts for interface windows such as stats, inventory, and pet controls.
