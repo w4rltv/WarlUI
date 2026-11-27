@@ -2,7 +2,7 @@
 
 **A custom interface for Dark Age of Camelot.**
 
-Four themes, eight color palettes, and configurable HUD elements, windows, and hotbars. Use **WarlUI Options** to bring your preferred look and layout together.
+Five themes, twelve color palettes, and configurable HUD elements, windows, and hotbars. Use **WarlUI Options** to bring your preferred look and layout together.
 
 **[Download & Installation Guide](https://warlui.com)** · **[GitHub Releases](https://github.com/w4rltv/WarlUI/releases)**
 
@@ -31,6 +31,7 @@ Visit [warlui.com](https://warlui.com) for downloads and installation instructio
 
 | Theme | Style |
 | --- | --- |
+| **Classic** | Reworked Original Daoc Classic Interface for Blackthorn. |
 | **Clean** | A restrained, streamlined look. |
 | **Defender** | A decorative, framed look. |
 | **Tusca Steel** | Steel styling with distinctive ornamental details. |
